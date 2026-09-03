@@ -37,6 +37,21 @@ This shell contains **no application logic** — it's a thin native window aroun
 - Window size/position remembered between launches
 - No telemetry, no bundled secrets, no local data storage beyond what the browser session already does
 
+## Highlights
+
+| | | |
+|---|---|---|
+| 💰 **Commission on every sale and renewal** | 🛒 **E-commerce · domains** | 🔒 **A restricted panel for customers** |
+| 🌍 **Fixed, global pricing** | 🔁 **Recurring income on renewals** | 🏦 **Direct bank payout (Stripe)** |
+
+## How it works
+
+1. **Apply** — Share your business details and sign the reseller agreement — it takes minutes.
+2. **AI approval** — Your application is reviewed automatically by our AI — most are approved within seconds.
+3. **Payout account** — Set up your Stripe payout account; commissions are transferred straight to your bank.
+4. **Add customers** — Create accounts for your customers; they manage their services from a restricted panel.
+5. **Earn commission** — Your commission is calculated automatically on every qualifying sale and renewal, and paid to you.
+
 ## Screenshots
 
 <div align="center">
@@ -66,6 +81,60 @@ Output installers land in `src-tauri/target/release/bundle/`.
 | Windows 10/11 | `.exe` (NSIS), `.msi` | ✅ |
 | Linux | `.deb`, `.rpm`, `.AppImage` | ✅ (built via CI) |
 | macOS | — | Not planned |
+
+## Frequently asked questions
+
+<details><summary><b>How do I become a software reseller?</b></summary><br>
+Apply to Wellers for free and you get your reseller dashboard. No stock to hold, no upfront payment and no technical team required — you can start selling to your own customers right away.
+</details>
+
+<details><summary><b>How much capital do I need to start?</b></summary><br>
+None. Wellers reselling is free: no entry fee, no monthly dues and no minimum sales commitment. You start without investment and earn as you sell.
+</details>
+
+<details><summary><b>How much commission do I earn?</b></summary><br>
+You take a share of every product you sell, and it is not a one-off: as long as your customer renews their subscription, you keep earning commission on each renewal.
+</details>
+
+<details><summary><b>Which products can I resell?</b></summary><br>
+The whole Winvestour line: Wommerce e-commerce plans, Wocial social media automation, hosting and domain services. You can combine packages to match each customer's needs.
+</details>
+
+<details><summary><b>How do I manage my customers?</b></summary><br>
+The reseller dashboard shows every customer's plan, renewal date and how much they have earned you. Adding customers, upgrading plans and tracking renewals all happen on the same screen.
+</details>
+
+<details><summary><b>Am I responsible for technical support?</b></summary><br>
+No. Infrastructure, updates and technical support are handled by Winvestour. You focus on selling and on the customer relationship — never on servers or software maintenance.
+</details>
+
+More answers on the [Wellers website](https://www.winvestour.com/wellers) and the [Winvestour organization page](https://github.com/Winvestour).
+
+## More from Winvestour
+
+One free account gives you all Winvestour apps.
+
+<table><tr>
+<td align="center" width="25%"><a href="https://github.com/Winvestour/winvestour"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winvestour.png" width="48" alt=""><br><b>Winvestour</b></a><br><sub><a href="https://www.winvestour.com/winvestour">Website</a></sub></td>
+<td align="center" width="25%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub><a href="https://www.winvestour.com/wommerce">Website</a></sub></td>
+<td align="center" width="25%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub><a href="https://www.winvestour.com/wocial">Website</a></sub></td>
+<td align="center" width="25%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
+</tr></table>
+
+<div align="center">
+
+### Wellers is free. Start today.
+
+Creating an account and using the app is free. You only pay for the paid services you actually use.
+
+<a href="https://www.winvestour.com/register"><img src="https://img.shields.io/badge/Create_a_free_account-059669?style=for-the-badge" alt="Create a free account" height="36"></a>&nbsp;
+<a href="https://github.com/Winvestour/wellers/releases/latest"><img src="https://img.shields.io/badge/Download-059669?style=for-the-badge&logo=github&logoColor=white" alt="Download" height="36"></a>
+
+[Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
+
+[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [LinkedIn](https://www.linkedin.com/in/winvestour-llc-940a6641b/) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
+
+</div>
 
 ## License
 
