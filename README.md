@@ -8,6 +8,12 @@ Wellers is Winvestour's reseller program. You sell Wommerce plans, Wocial, hosti
 
 <img src="assets/how-it-works.png" alt="How Wellers works: 1. Apply; 2. AI review; 3. Set up payouts; 4. Add customers" width="100%">
 
+## Inside Wellers
+
+The application screen: join as a company or as an individual reseller, then follow four short steps.
+
+<a href="https://www.winvestour.com/wellers"><img src="assets/join.webp" alt="Wellers application screen: join as a company or as an individual" width="100%"></a>
+
 ## What you get
 
 - **Commission on every sale** and on each renewal after it.
